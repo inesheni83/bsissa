@@ -1,0 +1,63 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+docker-compose*.yml
+Dockerfile
+.dockerignore
+
+# Node modules (sera réinstallé)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+/public/hot
+/public/storage
+/public/build
+
+# Laravel
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.*.backup
+.env.docker
+.env.mysql.backup
+.env.pgsql.example
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+/coverage
+.phpunit.result.cache
+
+# Documentation
+*.md
+!README.md
+docs/
+
+# Logs
+*.log
+storage/logs/*
+
+# Cache
+bootstrap/cache/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+
+# Temporary files
+*.tmp
+*.temp
